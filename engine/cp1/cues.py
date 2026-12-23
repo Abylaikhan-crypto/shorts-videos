@@ -1,0 +1,4 @@
+MOOD = {**{k: "mystery" for k in "abcd"}, "e": "sad", "f": "sad", "g": "mystery", "h": "tense", "i": "tense", "j": "tense"}
+AMB = {**{k: ("room", .6) for k in "abcdefg"}, "h": ("fog", .7), "i": ("fog", .7), "j": ("fog", .7)}
+CUES = [("a","nobody","sting",.35),("b","fork","click",.4),("b","knife","click",.4),("b","candle","swish",.25),("e","fork","thud",.35),("e","left","steps",.5),("f","very","swell",.35),("g","sleep","clock_tick",.4),
+("h","knocked","thud",.9),("h","knocked","thud",.9,0,.28),("h","knocked","thud",.9,0,.56),("i","man","door_open",.5),("i","eyes","sting",.5),("i","plate","swell",.4),("j","part","hit",.6)]
