@@ -61,3 +61,4 @@ make("warm_0", [Cc, Gg, Am, F, Cc, Gg, F, Cc], .92, "warm", 3); make("warm_1", [
 make("mystery_0", [Am, Em, F, E, Am, Dm, F, E], .95, "mystery", 5); make("mystery_1", [Dm, Bb, Am, Am, Dm, Bb, E, E], .95, "mystery", 6)
 make("tense_0", [Am, Am, F, F, Dm, Dm, E, E], .68, "tense", 7); make("tense_1", [Dm, Dm, Bb, Bb, Am, Am, E, E], .68, "tense", 8)
 make("dark_0", [Am, Bb, Am, E, Am, Bb, Dm, E], 1.1, "dark", 9)
+# comic_0.wav (pizzicato + clarinet, for ink-style comedy) is generated separately and kept in engine/music_keep/
